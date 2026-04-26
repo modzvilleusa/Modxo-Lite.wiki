@@ -1,4 +1,4 @@
-### **Programming**
+**Programming**
 
 
 Every modxo lite has already been programmed with the latest PrometheOS + Modxo firmware as well as tested.  
